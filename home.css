@@ -1,0 +1,233 @@
+#hero-section {
+    padding: 64px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 48px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.orange-bar {
+    width: 24px;
+    height: 3px;
+    background-color: #FF4D00;
+    margin-bottom: 14px;
+}
+
+.eyebrow {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    color: #6E6D6A;
+    margin-bottom: 12px;
+}
+
+.hero-text h1 {
+    font-size: 56px;
+    font-weight: 900;
+    line-height: 1.02;
+    letter-spacing: -1.5px;
+    margin-bottom: 20px;
+}
+
+.hero-subtext {
+    font-size: 15px;
+    color: #5C5B57;
+    line-height: 1.5;
+    max-width: 400px;
+    margin-bottom: 28px;
+}
+
+.btn-primary {
+    display: inline-block;
+    background-color: #FF4D00;
+    color: #181818;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 12px 32px;
+}
+
+.btn-primary:hover {
+    background-color: #E04300;
+}
+
+.hero-footnote {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    color: #888682;
+    margin-top: 250px;
+}
+
+.hero-image-card {
+    flex: 1.1;
+    background-color: #E5E4E0;
+
+}
+
+.hero-image-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+#featured-section {
+    padding: 40px 40px 80px;
+
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 28px;
+}
+
+.section-header h2 {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+.view-all {
+    text-decoration: none;
+    color: #181818;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.view-all:hover {
+    color: #FF4D00;
+}
+
+.sneaker-grid {
+    display: flex;
+    gap: 24px;
+}
+
+.sneaker-card {
+    flex: 1;
+}
+
+.card-img-box {
+    margin-bottom: 14px;
+}
+
+.card-img-box img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.card-category {
+    font-size: 10px;
+    font-weight: 700;
+    color: #888682;
+    letter-spacing: 0.5px;
+    margin-bottom: 6px;
+}
+
+.card-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 4px;
+}
+
+.card-title-row h3 {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.price {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.card-color {
+    font-size: 12px;
+    color: #6E6D6A;
+}
+
+#why-choose-us {
+    background-color: #E6E1D8;
+    padding: 56px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 32px;
+}
+
+.why-heading,
+.why-item {
+    flex: 1;
+}
+
+.why-item {
+    border-left: 1px solid #B8B0A2;
+    padding-left: 24px;
+}
+
+.why-heading h2 {
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.step-num {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #A65538;
+}
+
+.why-item h3 {
+    font-size: 15px;
+    font-size: 700;
+    margin-bottom: 4px;
+}
+
+.why-item p {
+    font-size: 12px;
+    color: #6E6D6A;
+}
+
+@media (max-width: 760px) {
+    #hero-section {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 40px 24px;
+        gap: 32px;
+    }
+    .hero-text h1 {
+        font-size: 40px;
+    }
+    .hero-footnote {
+        margin-top: 28px;
+    }
+    .hero-image-card {
+        width: 100%;
+    }
+    #featured-section {
+        padding: 36px 24px 56px;
+    }
+    .section-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    .sneaker-grid {
+        flex-direction: column;
+        gap: 36px;
+    }
+    #why-choose-us {
+        flex-direction: column;
+        padding: 44px 24px;
+        gap: 28px;
+    }
+}

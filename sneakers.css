@@ -1,0 +1,152 @@
+#hero {
+    background-color: #E6E1D8;
+    padding: 48px 40px 56px;
+}
+
+#line {
+    width: 24px;
+    height: 3px;
+    border: none;
+    background-color: #FF4D00;
+    margin-bottom: 14px;
+}
+
+#tag {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    color: #6E6D6A;
+    margin-bottom: 12px;
+}
+
+#hero h1 {
+    font-size: 44px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    margin-bottom: 12px;
+}
+
+#sub {
+    color: #5C5B57;
+    font-size: 15px;
+}
+
+#products {
+    padding: 36px 40px 40px;
+}
+
+#info-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+#info-row p {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    color: #888682;
+}
+
+#shoes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.card {
+    width: 31.8%;
+    margin-bottom: 44px;
+}
+
+.card figure {
+    position: relative;
+    background-color: #E5E4E0;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.badge {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    background-color: #FFFFFF;
+    color: #181818;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    padding: 6px 10px;
+}
+
+.type {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: #888682;
+    margin-top: 14px;
+}
+
+.name-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 6px;
+    margin-bottom: 8px;
+}
+
+.name-row h3 {
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.price {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.desc {
+    color: #6E6D6A;
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.order {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-decoration: none;
+    background-color: #FF4D00;
+    color: #181818;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 13px 18px;
+}
+
+.order:hover {
+    background-color: #E04300;
+}
+
+@media (max-width: 768px) {
+    #hero {
+        padding: 36px 24px 40px;
+    }
+    #hero h1 {
+        font-size: 34px;
+    }
+    #products {
+        padding: 32px 24px;
+    }
+    #info-row {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+    .card {
+        width: 100%;
+        margin-bottom: 36px;
+    }
+}
